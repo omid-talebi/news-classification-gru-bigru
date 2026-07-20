@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# TensorFlow
+checkpoints/
+*.h5
+*.keras
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
